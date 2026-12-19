@@ -33,3 +33,10 @@ google-services.json
 
 # Android Profiling
 *.hprof
+
+# Local web app files
+node_modules/
+dist/
+.env
+.env.local
+*.tsbuildinfo
